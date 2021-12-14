@@ -1,0 +1,1 @@
+> ![hi](https://www.google.com/search?q=%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83&prmd=nvix&sxsrf=AOaemvLXzJgXvpiFj7bhgJ_1id2ayxqeVg:1639518729848&source=lnms&tbm=isch&sa=X&ved=2ahUKEwje1fqbo-T0AhUGmBQKHbLvCvYQ_AUoA3oECAIQAw&biw=491&bih=925&dpr=2.2#imgrc=x-E8HcaZeaNFxM)Welcome to the hoss wiki!
